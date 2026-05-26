@@ -26,7 +26,7 @@
 | **高并发与分布式** | 分布式缓存（Redis / Tair）、消息队列（Kafka / RocketMQ / MetaQ）、分布式存储（HBase / OTS）、分库分表（TDDL） |
 | **大数据与可观测** | Flink / Blink、MaxCompute (ODPS)、SLS、Elasticsearch、Prometheus、Grafana、OpenTelemetry |
 | **架构能力** | 高并发系统设计、稳定性治理、可观测体系建设、供应链系统建模、领域驱动设计（DDD） |
-| **云原生** | Kubernetes、Docker、阿里云 EMAS、ARMS |
+| **云原生** | Kubernetes、Docker、阿里云 EMAS |
 
 ---
 
